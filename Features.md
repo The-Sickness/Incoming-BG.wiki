@@ -43,7 +43,7 @@ Choose from 68 preset messages covering every conceivable battleground scenario.
 ## Custom Messages
 Create your own custom messages for 'Send More', 'INC', 'All Clear', 'Need Heals', 'EFC', and 'FC'. Preview your message before sending, and clear individual messages with the new 'Clear' button beside each input field.
 
-> **WARNING:** Ensure your custom messages comply with the game’s Terms of Service (TOC). The addon author is not responsible for any violations or consequences resulting from such violations.
+> _****WARNING:** Ensure your custom messages comply with the game’s Terms of Service (TOC). The addon author is not responsible for any violations or consequences resulting from such violations.**_
 
 ---
 
